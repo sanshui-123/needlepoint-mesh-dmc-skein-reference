@@ -1,0 +1,36 @@
+{
+  "standard_dmc_skein_yards": 8.7,
+  "basketweave_multiplier": 1.38,
+  "meshes": [
+    {
+      "mesh": 10,
+      "stitches_per_sq_in": 100,
+      "continental_stitches_per_yard": 310,
+      "recommended_thread": "DMC Pearl Cotton #3 or Tapestry Wool"
+    },
+    {
+      "mesh": 12,
+      "stitches_per_sq_in": 144,
+      "continental_stitches_per_yard": 390,
+      "recommended_thread": "DMC Pearl Cotton #3 / #5"
+    },
+    {
+      "mesh": 13,
+      "stitches_per_sq_in": 169,
+      "continental_stitches_per_yard": 440,
+      "recommended_thread": "DMC Pearl Cotton #5 or 6-strand Stranded Cotton (full)"
+    },
+    {
+      "mesh": 14,
+      "stitches_per_sq_in": 196,
+      "continental_stitches_per_yard": 480,
+      "recommended_thread": "DMC Pearl Cotton #5"
+    },
+    {
+      "mesh": 18,
+      "stitches_per_sq_in": 324,
+      "continental_stitches_per_yard": 620,
+      "recommended_thread": "DMC Pearl Cotton #5 or 4 strands Stranded Cotton"
+    }
+  ]
+}
